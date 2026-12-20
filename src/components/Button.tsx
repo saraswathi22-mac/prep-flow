@@ -1,13 +1,8 @@
-import { ReactNode, ButtonHTMLAttributes } from "react";
+import { ReactNode } from "react";
 import { motion } from "framer-motion";
 import type { HTMLMotionProps } from "framer-motion";
 
-type Variant =
-  | "primary"
-  | "secondary"
-  | "danger"
-  | "outline"
-  | "ghost";
+type Variant = "primary" | "secondary" | "danger" | "outline" | "ghost";
 
 type Size = "sm" | "md" | "lg";
 

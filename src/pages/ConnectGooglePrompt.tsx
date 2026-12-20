@@ -65,8 +65,6 @@ function ConnectGooglePrompt({ onDone }: ConnectGooglePromptProps) {
     }
   };
 
-  const BRAND_GREEN = "#5A9C43" as const;
-
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 flex items-center justify-center px-4">
       <div className="w-full max-w-md rounded-3xl border border-white/60 bg-white/80 backdrop-blur-md shadow-[0_20px_60px_rgba(0,0,0,0.08)] p-8 text-center">

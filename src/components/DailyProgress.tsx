@@ -1,7 +1,5 @@
 import { motion } from "framer-motion";
-import BarChartRoundedIcon from "@mui/icons-material/BarChartRounded";
 import {
-  InsightsRounded,
   BoltRounded,
   CelebrationRounded,
   AssignmentRounded,

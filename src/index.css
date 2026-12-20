@@ -2,6 +2,29 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  /* Brand colours */
+  --brand-primary: #18762d;
+  --brand-hover: #125c23;
+  --brand-green: #589627;
+  --brand-accent: #ffb000;
+
+  /* Backgrounds and surfaces */
+  --brand-background: #f8faf7;
+  --brand-surface: #ffffff;
+  --brand-soft: #eaf3e5;
+
+  /* Typography colours */
+  --brand-heading: #1e293b;
+  --brand-muted: #64748b;
+
+  /* Borders */
+  --brand-border: #e2e8f0;
+
+  /* Typography */
+  --brand-font: "Plus Jakarta Sans", sans-serif;
+}
+
 body {
   min-height: 100vh;
 
@@ -16,12 +39,7 @@ body {
       rgba(168, 85, 247, 0.18),
       transparent 25%
     ),
-    linear-gradient(
-      135deg,
-      #f8fafc,
-      #eef2ff,
-      #f5f3ff
-    );
+    linear-gradient(135deg, #f8fafc, #eef2ff, #f5f3ff);
 
   background-attachment: fixed;
 }
