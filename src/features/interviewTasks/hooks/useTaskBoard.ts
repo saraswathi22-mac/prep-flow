@@ -38,7 +38,7 @@ const useTaskBoard = ({ filteredTasks, dispatch }: UseTaskBoardProps) => {
       editInterviewTask({
         id,
         updates: { status },
-      }),
+      })
     );
 
     if (status === "done") {
@@ -63,7 +63,7 @@ const useTaskBoard = ({ filteredTasks, dispatch }: UseTaskBoardProps) => {
 
     for (const column of Object.keys(boardTasks) as BoardColumn[]) {
       const hasActiveTask = boardTasks[column].find(
-        (task) => task.id === activeId,
+        (task) => task.id === activeId
       );
 
       if (hasActiveTask) {
@@ -85,11 +85,11 @@ const useTaskBoard = ({ filteredTasks, dispatch }: UseTaskBoardProps) => {
 
     if (sourceColumn === targetColumn) {
       const oldIndex = boardTasks[sourceColumn].findIndex(
-        (task) => task.id === activeId,
+        (task) => task.id === activeId
       );
 
       const newIndex = boardTasks[targetColumn].findIndex(
-        (task) => task.id === overId,
+        (task) => task.id === overId
       );
 
       if (oldIndex === newIndex) return;
@@ -110,7 +110,7 @@ const useTaskBoard = ({ filteredTasks, dispatch }: UseTaskBoardProps) => {
     if (!activeTask) return;
 
     const filteredSourceTasks = sourceTasks.filter(
-      (task) => task.id !== activeId,
+      (task) => task.id !== activeId
     );
 
     const updatedTask = {
@@ -128,11 +128,11 @@ const useTaskBoard = ({ filteredTasks, dispatch }: UseTaskBoardProps) => {
 
     dispatch(
       editInterviewTask({
-        id: activeId,
+        id: String(activeId),
         updates: {
           status: targetColumn,
         },
-      }),
+      })
     );
 
     if (targetColumn === "done") {

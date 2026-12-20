@@ -10,7 +10,7 @@ const interviewTaskSlice = createSlice({
 
   reducers: {
     // Load all tasks from localStorage
-    setTasks: (state, action: PayloadAction<InterviewTask[]>) => {
+    setTasks: (_state, action: PayloadAction<InterviewTask[]>) => {
       return action.payload;
     },
 
