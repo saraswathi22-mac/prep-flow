@@ -22,11 +22,13 @@
   --brand-border: #e2e8f0;
 
   /* Typography */
-  --brand-font: "Plus Jakarta Sans", sans-serif;
+  --brand-font: "Plus Jakarta Sans Variable", system-ui, sans-serif;
 }
 
 body {
+  margin: 0;
   min-height: 100vh;
+  font-family: "Poppins", sans-serif;
 
   background:
     radial-gradient(

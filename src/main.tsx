@@ -9,6 +9,7 @@ import { store } from "./store/store";
 // Routing
 import { BrowserRouter } from "react-router-dom";
 
+import "@fontsource-variable/plus-jakarta-sans";
 // Global styles
 import "./index.css";
 
