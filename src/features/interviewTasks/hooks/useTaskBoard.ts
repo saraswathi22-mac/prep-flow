@@ -55,11 +55,11 @@ const useTaskBoard = ({ filteredTasks, dispatch }: UseTaskBoardProps) => {
 
     if (!over) return;
 
-    const activeId = active.id;
-    const overId = over.id;
+    const activeId = String(active.id);
+    const overId = String(over.id);
 
-    let sourceColumn = null;
-    let targetColumn = null;
+    let sourceColumn: BoardColumn | null = null;
+    let targetColumn: BoardColumn | null = null;
 
     for (const column of Object.keys(boardTasks) as BoardColumn[]) {
       const hasActiveTask = boardTasks[column].find(
@@ -92,7 +92,9 @@ const useTaskBoard = ({ filteredTasks, dispatch }: UseTaskBoardProps) => {
         (task) => task.id === overId
       );
 
-      if (oldIndex === newIndex) return;
+      if (oldIndex === -1 || newIndex === -1 || oldIndex === newIndex) {
+        return;
+      }
 
       setBoardTasks((prev) => ({
         ...prev,
@@ -128,7 +130,7 @@ const useTaskBoard = ({ filteredTasks, dispatch }: UseTaskBoardProps) => {
 
     dispatch(
       editInterviewTask({
-        id: String(activeId),
+        id: activeId,
         updates: {
           status: targetColumn,
         },
